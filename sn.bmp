@@ -426,19 +426,8 @@
 		},*/                                                                     
     
         //本地/jar/ou.jar
- {"key":"💡大米星球","name":"♻️低速❶丨有广","type":3,"api":"csp_AppDaMi","jar":"https://gitee.com/lmtf/yeyu/raw/master/jar/ou.jar","searchable":1,"quickSearch":0,"filterable":0},
+ {"key":"💡大米星球","name":"♻️低速❶丨有广","type":3,"api":"csp_AppDaMi","jar":"./lib/ou.jar","searchable":1,"quickSearch":0,"filterable":0},
 
-/*{
-"key": "csp_cally失效",
-"name": "❤️低速",
-"type": 3,
-"api": "csp_XBPQ",
-"jar": "https://gitee.com/lmtf/yeyu/raw/master/jar/0407.jar",
-"searchable": 1,
-"quickSearch": 1,
-"filterable": 1,
-"ext": "https://gitee.com/lmtf/yeyu/raw/master/lib/cally%E8%87%AA%E5%BB%BA.json"
-},*/
  /*{"key": "猎狼失效","name": "🦁低速❸","type": 3,"api": "csp_XBPQ","ext": {"分类url": "http://ys2.llangys.top/index.php/vod/show/by/{by}/id/{cateId}/letter/{letter}/year/{year}/page/{catepg}.html","分类": "短剧$20#电视剧$2#电影$1#动漫$3#综艺$4"}},*/
  /* {
       "key": "茅台",
