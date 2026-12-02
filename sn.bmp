@@ -400,12 +400,12 @@
 
 /*{"key":"欧歌金牌","name":"💡高速②","jar": "http://jar.yy.xn--dkw.xn--6qq986b3xl/m/jar?id=index;md5;94cc7730ebec586a25a1179bc4b2754b","type":3,"api":"csp_Jpys","ext":"https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"},*/
 
-//秋水自己制作
+//秋水自己制作./lib/drpy3.bundle.js
 {
         "key": "懂片帝[js]",
-        "name": "⭐️高清③丨🅙",
+        "name": "⭐️高清③丨新🅙",
         "type": 3,
-        "api": "./lib/drpy3.bundle.js",
+        "api": "https://wp.kayyw.com/f/MaQ7H6/drpy3.bundle.js",
         "searchable": 1,
         "quickSearch": 1,
         "filterable": 1,
