@@ -248,7 +248,17 @@
             "changeable": 1,
             "ext": "AppV7Mtq"
         },
-
+{
+      "key": "山楂",
+      "name": "🔷超清⑵丨大屏4K",
+      "jar": "./lib/26124.jar;md5;86e28fc3cfa9d158bc0c60bfadc57ac9",
+      "type": 3,
+      "api": "csp_MiNO",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
 //26629db👩🏻‍💼这个也是getjs四叶草失效
 //🌾和天神
   /*{
