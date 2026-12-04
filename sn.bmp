@@ -251,7 +251,7 @@
 {
       "key": "山楂",
       "name": "🔷超清⑵丨大屏4K",
-      "jar": "./lib/26124.jar;md5;86e28fc3cfa9d158bc0c60bfadc57ac9",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/lmtf0379/ly/refs/heads/main/lib/26124.jar;md5;86e28fc3cfa9d158bc0c60bfadc57ac9",
       "type": 3,
       "api": "csp_MiNO",
       "searchable": 1,
